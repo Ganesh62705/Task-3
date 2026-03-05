@@ -1,0 +1,24 @@
+body{
+    background-color: orangered;
+}
+#bglime{
+    background-color: lime;
+}
+.head{
+    color: blue;
+}
+span{
+    color: red;
+}
+p{
+    color: white;
+}
+#para{
+    color: green;
+}
+ul{
+    color:white
+}
+ul span{
+    background-color: blue;
+}
